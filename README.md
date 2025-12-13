@@ -1,9 +1,10 @@
 DÖNEM SONU PROJESİ
 
 Hazırayan: Ceren
-#Phyton Pro
-#İnternet sitesi
+
+#Phyton Pro #İnternet sitesi
 # REPO
+
 ## Projemin fikri:
 > Projem ilkim değişimi konusuyla alakalı olacak, insanlara iklim değişikliğini nasıl en aza indirebileceklerini anlatacağım
 > Projemi bir internet sitesi halinde sunacağım ve şunları içerecek:
